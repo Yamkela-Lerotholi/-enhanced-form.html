@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enhanced Form</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+        }
+
+        table {
+            margin-top: 20px;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+        }
+
+        .media {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Signup Form</h1>
+        <p>Fill in your details below</p>
+    </header>
+
+    <main>
+        <form action="#" method="post" autocomplete="on">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="pass" placeholder="Create password" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select gender</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 0831234567" pattern="[0-9]{10}" required>
+
+            <label for="bio">About You:</label>
+            <textarea id="bio" name="bio" rows="4" placeholder="Write something about yourself" required></textarea>
+
+            <label for="id">Member ID (readonly):</label>
+            <input type="text" id="id" name="id" value="RND2025" readonly>
+
+            <label>
+                <input type="checkbox" name="terms" required>
+                I accept the terms & conditions
+            </label>
+
+            <p>Subscribe to our newsletter?</p>
+            <label><input type="radio" name="newsletter" value="yes" required> Yes</label>
+            <label><input type="radio" name="newsletter" value="no"> No</label>
+
+            <br><br>
+            <input type="submit" value="Submit">
+        </form>
+
+        <h2>Why Register?</h2>
+        <ul>
+            <li>Member discounts</li>
+            <li>Free learning material</li>
+            <li>Exclusive access to webinars</li>
+        </ul>
+
+        <h2>Steps to Join</h2>
+        <ol>
+            <li>Fill in the form</li>
+            <li>Submit your info</li>
+            <li>Check your email for confirmation</li>
+        </ol>
+
+        <h2>Pricing Plans</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Plan</th>
+                    <th>Cost</th>
+                    <th>What you get</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Basic</td>
+                    <td>Free</td>
+                    <td>Access to general content</td>
+                </tr>
+                <tr>
+                    <td>Standard</td>
+                    <td>R49/month</td>
+                    <td>Includes videos and downloads</td>
+                </tr>
+                <tr>
+                    <td>Premium</td>
+                    <td>R99/month</td>
+                    <td>All access + support</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="media">
+            <h2>Watch our intro</h2>
+            <video width="100%" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser doesn’t support the video tag.
+            </video>
+
+            <h2>Meet our team</h2>
+            <img src="https://via.placeholder.com/400x200" alt="Team photo" width="100%">
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 MyWebsite. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
